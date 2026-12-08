@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BTAd เทคโนโลยีธุรกิจดิจิทัล</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, a vocational department welcoming new students
+   IDEA the college's own sky-blue and white, worn like a shop window of a digital business
+   PICTURE a large illustrated laptop + phone running an online shop the students built
+   COLOUR white and sky blue only, the college colours, deep blue ink
+   TYPE Prompt (Thai display) + Sarabun (Thai text)
+   LAYOUT laptop: title left, picture right in a full-width blue band; phone: title, picture, buttons */
+:root{color-scheme:light;--bg:#ffffff;--ink:#0b2a52;--soft:#4a6385;--sky:#4db8f5;--skyl:#eaf6ff;--deep:#1565c0;--sun:#bfe6ff;--line:#cfe5f7;--card:#ffffff}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--deep)}
+body{margin:0!important;padding:0!important;background:var(--bg);color:var(--ink);font:17px/1.65 Sarabun,"Noto Sans Thai",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Prompt,Sarabun,sans-serif;line-height:1.2;letter-spacing:-.01em;margin:0 0 .5em}
+h1{font-size:clamp(32px,5.4vw,56px)}h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:20px}
+p{margin:0 0 1em}a{color:var(--deep)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--deep);z-index:20}
+header{position:sticky;top:0;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(10px + env(safe-area-inset-top,0px))!important;z-index:10;background:var(--deep);color:#fff;padding:10px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:Prompt;font-weight:700;font-size:19px}
+.logo img{width:44px;height:auto}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:999px;font-size:15px;white-space:nowrap}
+nav a:hover{background:rgba(255,255,255,.15)}nav a[aria-current=page]{background:#fff;color:#1565c0;font-weight:600}
+#menuBtn{display:none;margin-left:auto;background:#fff;color:#1565c0;border:0;border-radius:10px;font:600 16px Prompt;padding:8px 14px;min-height:44px}
+@media(max-width:860px){#menuBtn{display:block}nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}nav a{padding:12px 14px;font-size:17px}}
+.hero{background:linear-gradient(180deg,#d6efff,#ffffff);color:var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center}
+.hero p.lead{font-size:19px;max-width:34em}
+.hero .fig{min-height:380px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .fig{min-height:280px}}
+.fig{position:relative}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:10px 20px;border-radius:12px;background:var(--deep);color:#fff;text-decoration:none;font:600 16px Prompt;border:0;cursor:pointer}
+.btn.alt{background:#fff;color:var(--deep);border:2px solid var(--deep)}.btn:hover{filter:brightness(1.12)}
+.btn.y{background:var(--sky);color:#fff}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px;margin-top:22px}
+.facts div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;color:var(--ink)}
+.facts strong{display:block;font:700 26px Prompt;color:#1565c0}
+.cap{font-size:14px;color:var(--soft)}.hero .cap{color:var(--soft)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:820px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:600px) and (max-width:820px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin-bottom:.3em}
+.tint{background:var(--skyl)}
+.tag{display:inline-block;font-size:13px;background:var(--sky);color:#fff;border-radius:6px;padding:1px 8px;font-weight:600}
+.pagehead{background:var(--skyl);border-bottom:4px solid var(--sky)}
+.pagehead p{color:var(--soft);max-width:40em;margin:0}
+.crumb{font-size:15px;margin-bottom:8px}
+.ico{width:56px;height:56px;display:block;margin-bottom:10px}
+ul.clean{padding-left:1.2em;margin:0}ul.clean li{margin-bottom:.4em}
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:10px}
+.step{padding:16px;border-top:8px solid var(--sky);background:var(--card);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.step:first-child{border-left:1px solid var(--line)}.step:nth-child(2){border-top-color:var(--deep)}.step:nth-child(3){border-top-color:#8fd0f7}.step:nth-child(4){border-top-color:#0b2a52}
+.step b{font:700 22px Prompt;display:block}
+@media(max-width:820px){.path{grid-template-columns:minmax(0,1fr)}.step{border-left:1px solid var(--line)}}
+.work{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.work .thumb{aspect-ratio:16/10;position:relative}.work .thumb svg{position:absolute;inset:0;width:100%;height:100%}
+.work .body{padding:14px 18px}
+.time{border-left:4px solid var(--sky);padding-left:18px}
+.time div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.time b{font-family:Prompt;color:var(--deep);white-space:nowrap}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--skyl);font-family:Prompt;font-weight:500}
+.quiz .q{margin-bottom:14px}.quiz .opts{display:flex;gap:8px;flex-wrap:wrap}
+.quiz button{min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--sky);background:var(--card);color:var(--ink);font:500 15px Prompt;cursor:pointer}
+.quiz button[aria-pressed=true]{background:var(--sky);color:#06223f}
+.meter{height:18px;border-radius:999px;background:var(--line);overflow:hidden;margin:10px 0}.meter i{display:block;height:100%;background:var(--deep);width:0;transition:width .4s}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:10px;background:var(--card)}summary{cursor:pointer;font:500 17px Prompt}
+.contact b{font-family:Prompt}
+.big{font:700 clamp(24px,3vw,32px) Prompt;color:var(--deep);white-space:nowrap}
+footer{background:var(--deep);color:#e6f3ff}footer a{color:#fff}
+footer .grid3{font-size:15px}
+.src{font-size:14px}.src li{margin-bottom:4px;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.btn,nav a,#menuBtn,.quiz button,a.card,.logo{transition:transform .15s cubic-bezier(.3,1.6,.5,1)}
+.btn:hover,a.card:hover{transform:translateY(-3px)}
+.btn:active,nav a:active,#menuBtn:active,.quiz button:active,a.card:active,.logo:active{transform:scale(.9)}
+.boing{animation:boing .55s cubic-bezier(.28,1.8,.5,1)}
+@keyframes boing{0%{transform:scale(.85)}35%{transform:scale(1.12,.92)}55%{transform:scale(.95,1.06)}75%{transform:scale(1.03,.98)}100%{transform:scale(1)}}
+.vid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center}
+.phonewrap{justify-self:center;width:100%;max-width:300px}
+.phone{position:relative;aspect-ratio:9/18.5;border-radius:36px;background:#0b2a52;padding:10px;box-shadow:0 14px 30px rgba(21,101,192,.3)}
+.notch{position:absolute;top:16px;left:50%;transform:translateX(-50%);width:70px;height:18px;border-radius:10px;background:#0b2a52;z-index:3}
+.feed{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;border-radius:28px;background:#000;scrollbar-width:none;overscroll-behavior:contain}
+.feed::-webkit-scrollbar{display:none}.feed:focus-visible{outline:3px solid var(--sky)}
+.clip{height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative}
+.clip video{width:100%;height:100%;object-fit:cover;display:block;cursor:pointer}
+.ovl{position:absolute;left:24px;right:60px;bottom:30px;color:#fff;font:500 14px Prompt;text-shadow:0 1px 4px rgba(0,0,0,.7);pointer-events:none;display:flex;flex-direction:column}
+.ovl b{font-size:16px}
+.bigplay{position:absolute;inset:0;display:grid;place-items:center;font-size:54px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.5);pointer-events:none;opacity:0;transition:opacity .2s}
+.bigplay.on{opacity:.9}
+.mute{position:absolute;top:44px;right:22px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.45);font-size:20px;cursor:pointer;z-index:3}
+.prog{position:absolute;left:20px;right:20px;bottom:18px;height:4px;border-radius:2px;background:rgba(255,255,255,.3);overflow:hidden;pointer-events:none}
+.prog i{display:block;height:100%;width:0;background:#fff}
+.feednav{display:flex;justify-content:center;gap:12px;margin-top:12px}
+.feednav button{width:48px;height:48px;border-radius:50%;border:2px solid var(--deep);background:#fff;color:var(--deep);font-size:18px;cursor:pointer;transition:transform .15s cubic-bezier(.3,1.6,.5,1)}
+.feednav button:active{transform:scale(.88)}
+@media(max-width:820px){.phonewrap{max-width:260px}}
+@media(max-width:820px){.vid{grid-template-columns:minmax(0,1fr)}}
+.showcase{display:flex;gap:22px;align-items:center;text-decoration:none;color:inherit;background:var(--skyl);border:2px solid var(--sky)}
+.showcase .sc-ico{width:120px;height:90px;flex:none}
+.showcase p{margin:0 0 .4em}.sc-link{font:500 15px Prompt;color:var(--deep);overflow-wrap:anywhere}
+@media(max-width:600px){.showcase{flex-direction:column;align-items:flex-start}}
+.float{animation:fl 4s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}
+</style>
+
+<header>
+ <div class="wrap">
+  <a class="logo" href="#home" aria-label="กลับหน้าแรก"><img src="logo.png" alt="ตราวิทยาลัยอาชีวศึกษาเทคนิคบริหารธุรกิจกรุงเทพ รูปเรือใบกลางทะเล มีภูเขาและดวงอาทิตย์ ขอบสีน้ำเงิน" width="44" height="44"><span>BTAd เทคโนโลยีธุรกิจดิจิทัล</span></a>
+  <button id="menuBtn" aria-expanded="false" aria-controls="nav">เมนู ☰</button>
+  <nav id="nav" aria-label="เมนูหลัก">
+   <a href="#home">หน้าแรก</a>
+   <a href="#about">แนะนำสาขา</a>
+   <a href="#works">ผลงานและกิจกรรม</a>
+   <a href="#career">อาชีพและเรียนต่อ</a>
+   <a href="#apply">สมัครและติดต่อ</a>
+   <a href="#more">อื่นๆ</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<!-- ===== HOME ===== -->
+<section id="p-home" data-page="home">
+ <div class="hero band">
+  <div class="wrap">
+   <div>
+    <img src="logo.png" alt="ตราวิทยาลัยอาชีวศึกษาเทคนิคบริหารธุรกิจกรุงเทพ" width="96" height="96" style="display:block;margin-bottom:12px">
+    <span class="tag">เปิดรับสมัคร ปีการศึกษา 2569 · ปวช. และ ปวส.</span>
+    <h1 style="margin-top:14px">สร้างธุรกิจของตัวเอง บนโลกดิจิทัล</h1>
+    <p class="lead">สาขาเทคโนโลยีธุรกิจดิจิทัล วิทยาลัยอาชีวศึกษาเทคนิคบริหารธุรกิจกรุงเทพ (บี.ที.แอด) เรียนทั้งคอมพิวเตอร์ ออกแบบ และการขายออนไลน์ ลงมือทำจริงตั้งแต่ปีแรก</p>
+    <div class="btns">
+     <a class="btn" href="#about">รู้จักสาขา</a>
+     <a class="btn alt" href="#apply">สมัครเรียน</a>
+     <a class="btn y" href="#more">ทำแบบทดสอบ: เหมาะกับเราไหม?</a>
+    </div>
+    <div class="facts">
+     <div><strong>2522</strong>ปีที่ก่อตั้งวิทยาลัย</div>
+     <div><strong>ปวช. · ปวส.</strong>เปิดสอน 2 ระดับ</div>
+     <div><strong>สุขุมวิท 73</strong>เขตวัฒนา กรุงเทพฯ</div>
+    </div>
+   </div>
+   <div class="fig" role="img" aria-label="ภาพประกอบ: แล็ปท็อปและโทรศัพท์แสดงหน้าร้านค้าออนไลน์ กราฟยอดขาย และกล่องพัสดุ สื่อถึงการเรียนธุรกิจดิจิทัล (ภาพวาดประกอบ ไม่ใช่ภาพถ่ายจริง)">
+    <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+     <defs><linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3f4ff"/></linearGradient></defs>
+     <circle cx="470" cy="80" r="56" fill="#8fd0f7"/>
+     <ellipse cx="300" cy="392" rx="270" ry="18" fill="#1565c0" opacity=".25"/>
+     <!-- laptop -->
+     <rect x="70" y="60" width="380" height="250" rx="16" fill="#0b2a52"/>
+     <rect x="86" y="76" width="348" height="218" rx="6" fill="url(#scr)"/>
+     <rect x="86" y="76" width="348" height="26" fill="#1565c0"/>
+     <circle cx="100" cy="89" r="5" fill="#8fd0f7"/><circle cx="116" cy="89" r="5" fill="#fff"/><circle cx="132" cy="89" r="5" fill="#2aa7f0"/>
+     <text x="160" y="94" font-family="Prompt" font-size="13" fill="#fff">ร้านของฉัน.shop</text>
+     <g font-family="Prompt" font-size="12" fill="#0b2a52">
+      <rect x="102" y="116" width="96" height="82" rx="8" fill="#2aa7f0"/><circle cx="150" cy="150" r="22" fill="#fff" opacity=".9"/>
+      <rect x="212" y="116" width="96" height="82" rx="8" fill="#8fd0f7"/><rect x="238" y="134" width="44" height="44" rx="6" fill="#fff" opacity=".9"/>
+      <rect x="322" y="116" width="96" height="82" rx="8" fill="#1565c0"/><path d="M350 180 l20-34 l20 34z" fill="#fff" opacity=".9"/>
+      <text x="102" y="216">เสื้อยืด ฿199</text><text x="212" y="216">แก้วน้ำ ฿89</text><text x="322" y="216">พวงกุญแจ ฿49</text>
+     </g>
+     <polyline points="104,276 150,262 196,268 242,246 288,250 334,228 380,214 416,196" fill="none" stroke="#1565c0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+     <circle cx="416" cy="196" r="7" fill="#8fd0f7" stroke="#1565c0" stroke-width="3"/>
+     <path d="M40 310 h440 l-24 26 h-392z" fill="#ffffff" stroke="#0b2a52" stroke-width="3"/>
+     <!-- phone -->
+     <g class="float">
+      <rect x="430" y="150" width="120" height="220" rx="20" fill="#0b2a52"/>
+      <rect x="440" y="166" width="100" height="186" rx="10" fill="#fff"/>
+      <rect x="452" y="180" width="76" height="16" rx="8" fill="#e3f4ff"/>
+      <rect x="452" y="206" width="76" height="60" rx="8" fill="#2aa7f0"/>
+      <text x="490" y="286" text-anchor="middle" font-family="Prompt" font-size="12" fill="#0b2a52">ยอดขายวันนี้</text>
+      <text x="490" y="310" text-anchor="middle" font-family="Prompt" font-weight="700" font-size="20" fill="#1565c0">+32%</text>
+      <rect x="452" y="322" width="76" height="20" rx="10" fill="#8fd0f7"/>
+      <text x="490" y="336" text-anchor="middle" font-family="Prompt" font-size="11" fill="#0b2a52">สั่งซื้อเลย</text>
+     </g>
+     <!-- parcels -->
+     <rect x="18" y="330" width="58" height="48" rx="4" fill="#d9a35b"/><rect x="18" y="330" width="58" height="10" fill="#c48a3f"/><rect x="42" y="330" width="10" height="48" fill="#8fd0f7"/>
+     <rect x="30" y="296" width="40" height="34" rx="4" fill="#e6b877"/><rect x="46" y="296" width="8" height="34" fill="#8fd0f7"/>
+    </svg>
+   </div>
+  </div>
+ </div>
+ <div class="band"><div class="wrap">
+  <h2>เรียนอะไร ไปไหนได้บ้าง</h2>
+  <div class="grid3">
+   <a class="card" href="#about" style="text-decoration:none;color:inherit"><svg class="ico" viewBox="0 0 56 56" role="img" aria-label="ไอคอนจอคอมพิวเตอร์"><rect x="4" y="8" width="48" height="32" rx="5" fill="#2aa7f0"/><rect x="22" y="42" width="12" height="6" fill="#1565c0"/><rect x="14" y="48" width="28" height="4" rx="2" fill="#1565c0"/></svg><h3>แนะนำสาขา</h3><p>รายวิชาเด่น ทักษะที่ได้ และวิธีเรียนแบบลงมือทำ</p></a>
+   <a class="card" href="#works" style="text-decoration:none;color:inherit"><svg class="ico" viewBox="0 0 56 56" role="img" aria-label="ไอคอนถ้วยรางวัล"><path d="M14 8h28v12a14 14 0 0 1-28 0z" fill="#8fd0f7"/><rect x="24" y="34" width="8" height="8" fill="#1565c0"/><rect x="16" y="42" width="24" height="6" rx="2" fill="#1565c0"/></svg><h3>ผลงานและกิจกรรม</h3><p>เกียรติคุณของวิทยาลัย และตัวอย่างโปรเจกต์ของนักเรียน</p></a>
+   <a class="card" href="#career" style="text-decoration:none;color:inherit"><svg class="ico" viewBox="0 0 56 56" role="img" aria-label="ไอคอนกระเป๋าทำงาน"><rect x="6" y="18" width="44" height="30" rx="5" fill="#1565c0"/><rect x="20" y="10" width="16" height="10" rx="3" fill="none" stroke="#1565c0" stroke-width="4"/><rect x="6" y="28" width="44" height="5" fill="#2aa7f0"/></svg><h3>อาชีพและเรียนต่อ</h3><p>จาก ปวช. สู่ ปวส. ปริญญาตรี หรือเปิดร้านของตัวเอง</p></a>
+  </div>
+ </div></div>
+ <div class="band tint"><div class="wrap vid">
+  <div>
+   <h2>ชมวิดีโอสาขา</h2>
+   <p>ดูบรรยากาศของสาขาเทคโนโลยีธุรกิจดิจิทัล บี.ที.แอด เลื่อนดูคลิปในจอโทรศัพท์ได้เหมือน TikTok หรือเปิดดูต้นฉบับบน Facebook</p>
+   <div class="btns"><a class="btn" href="https://www.facebook.com/share/r/1H6M5LULNN/" target="_blank" rel="noopener">ดูต้นฉบับบน Facebook</a></div>
+  </div>
+  <div class="phonewrap">
+   <div class="phone">
+    <div class="notch" aria-hidden="true"></div>
+    <div class="feed" id="feed" tabindex="0" aria-label="วิดีโอของสาขา 3 คลิป เลื่อนขึ้นลงเพื่อดูคลิปถัดไป">
+     <div class="clip"><video src="reel.mp4" poster="reel-poster.jpg" muted loop playsinline preload="metadata" aria-label="คลิปที่ 1 วิดีโอแนะนำสาขา ความยาวประมาณ 8 วินาที"></video></div>
+     <div class="clip"><video src="reel2.mp4" poster="reel2-poster.jpg" muted loop playsinline preload="metadata" aria-label="คลิปที่ 2 วิดีโอของสาขา ความยาวประมาณ 16 วินาที"></video></div>
+     <div class="clip"><video src="reel3.mp4" poster="reel3-poster.jpg" muted loop playsinline preload="metadata" aria-label="คลิปที่ 3 วิดีโอของสาขา ความยาวประมาณ 33 วินาที"></video></div>
+    </div>
+    <div class="ovl" aria-hidden="true"><b>@btad.digital</b><span id="clipNo">คลิป 1/3</span></div>
+    <div class="bigplay" id="bigplay" aria-hidden="true">▶</div>
+    <button class="mute" id="mute" type="button" aria-label="เปิดเสียง">🔇</button>
+    <div class="prog" aria-hidden="true"><i id="prog"></i></div>
+   </div>
+  </div>
+ </div></div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="p-about" data-page="about" hidden>
+ <div class="pagehead band"><div class="wrap">
+  <div class="crumb"><a href="#home">← กลับหน้าแรก</a></div>
+  <h1>แนะนำสาขาเทคโนโลยีธุรกิจดิจิทัล</h1>
+  <p>สาขาที่รวม "คอมพิวเตอร์" กับ "ธุรกิจ" ไว้ด้วยกัน เดิมวิทยาลัยใช้ชื่อแผนกว่า คอมพิวเตอร์ธุรกิจ</p>
+ </div></div>
+ <div class="band"><div class="wrap grid2">
+  <div>
+   <h2>เรียนเพื่อใช้เทคโนโลยีทำธุรกิจได้จริง</h2>
+   <p>นักเรียนจะได้ใช้โปรแกรมสำนักงาน ออกแบบกราฟิก ทำเว็บไซต์ ดูแลข้อมูล และขายของออนไลน์ เพื่อนำไปทำงานในสำนักงาน หรือเริ่มธุรกิจของตนเอง</p>
+   <p>เรียนในวิทยาลัยประเภทวิชาบริหารธุรกิจ ที่มีปรัชญาว่า <b>"วิชาการเด่น คิดดี มีคุณธรรม งามบุคลิกภาพ"</b> และอัตลักษณ์ <b>"คิดเป็น ยิ้มง่าย ไหว้สวย"</b></p>
+   <div class="scroll"><table>
+    <thead><tr><th>ระดับ</th><th>รับผู้จบ</th><th>ระยะเวลา</th></tr></thead>
+    <tbody>
+     <tr><td>ปวช.</td><td>ม.3 หรือ กศน. ม.3</td><td style="white-space:nowrap">3 ปี</td></tr>
+     <tr><td>ปวส.</td><td>ม.6, ปวช. ทุกสาขา หรือ กศน. ม.6</td><td style="white-space:nowrap">2 ปี</td></tr>
+    </tbody></table></div>
+   <p class="cap" style="margin-top:8px">คุณสมบัติผู้สมัครจากระเบียบการรับสมัครของวิทยาลัย ระยะเวลาเรียนตามหลักสูตรอาชีวศึกษาทั่วไป</p>
+  </div>
+  <div class="card tint">
+   <h3>ตัวอย่างสิ่งที่ได้เรียน</h3>
+   <ul class="clean">
+    <li><b>โปรแกรมสำนักงาน</b> Word, Excel, PowerPoint สำหรับงานธุรกิจ</li>
+    <li><b>กราฟิกและมัลติมีเดีย</b> ออกแบบโพสต์ โลโก้ ตัดต่อวิดีโอสั้น</li>
+    <li><b>เว็บไซต์และแอป</b> สร้างหน้าเว็บ ร้านค้าออนไลน์</li>
+    <li><b>การเขียนโปรแกรมเบื้องต้น</b> และฐานข้อมูล</li>
+    <li><b>การตลาดดิจิทัล</b> ขายผ่านโซเชียลมีเดียและแพลตฟอร์มออนไลน์</li>
+    <li><b>ฮาร์ดแวร์และเครือข่าย</b> ดูแลคอมพิวเตอร์ในสำนักงาน</li>
+    <li><b>ฝึกงาน / ฝึกอาชีพ</b> ในสถานประกอบการจริง</li>
+   </ul>
+  </div>
+ </div></div>
+ <div class="band tint"><div class="wrap">
+  <h2>เส้นทาง 3 ปีใน ปวช.</h2>
+  <div class="path">
+   <div class="step"><b>ปี 1</b>พื้นฐานคอมพิวเตอร์ โปรแกรมสำนักงาน และธุรกิจเบื้องต้น</div>
+   <div class="step"><b>ปี 2</b>กราฟิก เว็บไซต์ ฐานข้อมูล และการขายออนไลน์</div>
+   <div class="step"><b>ปี 3</b>ฝึกงานในสถานประกอบการ และทำโครงการของตัวเอง</div>
+   <div class="step" style="color:inherit"><b>จบแล้ว</b>ทำงาน เรียนต่อ ปวส. หรือเปิดธุรกิจออนไลน์</div>
+  </div>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <h2>ผลงานตัวอย่างจากการเรียนสาขานี้</h2>
+  <a class="card showcase" href="https://iqv98026-svg.github.io/R9/#catalog" target="_blank" rel="noopener">
+   <svg class="sc-ico" viewBox="0 0 120 90" role="img" aria-label="ไอคอนจอยเกม สื่อถึงเว็บไซต์รวมเกม"><rect x="6" y="20" width="108" height="56" rx="28" fill="#1565c0"/><rect x="26" y="42" width="24" height="8" rx="2" fill="#fff"/><rect x="34" y="34" width="8" height="24" rx="2" fill="#fff"/><circle cx="84" cy="40" r="7" fill="#8fd0f7"/><circle cx="96" cy="54" r="7" fill="#fff"/></svg>
+   <div>
+    <h3>รวมเกมเด็ก B.T.Ad</h3>
+    <p>เว็บไซต์คลังเกมที่เล่นได้บนเบราว์เซอร์ ตัวอย่างผลงานการทำเว็บไซต์ของนักเรียนสาขาเทคโนโลยีธุรกิจดิจิทัล</p>
+    <span class="sc-link">iqv98026-svg.github.io/R9 ↗</span>
+   </div>
+  </a>
+ </div></div>
+</section>
+
+<!-- ===== WORKS ===== -->
+<section id="p-works" data-page="works" hidden>
+ <div class="pagehead band"><div class="wrap">
+  <div class="crumb"><a href="#home">← กลับหน้าแรก</a></div>
+  <h1>ผลงานและกิจกรรม</h1>
+  <p>เกียรติคุณจริงของวิทยาลัย และตัวอย่างผลงานที่นักเรียนสาขานี้ทำได้</p>
+ </div></div>
+ <div class="band"><div class="wrap grid2">
+  <div>
+   <h2>เกียรติคุณของวิทยาลัย</h2>
+   <div class="time">
+    <div><b>2538</b><span>รางวัลชนะเลิศ ระดับจังหวัด โครงการ "เสมารวมใจ ต้านภัยยาบ้า" ของกระทรวงศึกษาธิการ</span></div>
+    <div><b>2542–46</b><span>ได้รับรองมาตรฐานคุณภาพการศึกษาจากกระทรวงศึกษาธิการ</span></div>
+    <div><b>2548</b><span>ผ่านการประเมินคุณภาพภายนอกจาก สมศ.</span></div>
+    <div><b>2551</b><span>ผ่านการประเมินคุณภาพภายนอกจาก สมศ. อีกครั้ง</span></div>
+    <div><b>ทุกปี</b><span>กิจกรรมจิตอาสา จัดหาทุนให้เด็กกำพร้าและผู้สูงอายุ ได้รับโล่เกียรติคุณ "บำเพ็ญประโยชน์ต่อผู้ด้อยโอกาส"</span></div>
+   </div>
+   <p class="cap" style="margin-top:10px">ที่มา: หน้าเกียรติคุณวิทยาลัย btad.ac.th · ภาพกิจกรรมจริงดูได้ที่ <a href="http://www.btad.ac.th/ev_img.php">หน้ารวมภาพกิจกรรมของวิทยาลัย</a></p>
+  </div>
+  <div class="card tint">
+   <h3>กิจกรรมในวิทยาลัย</h3>
+   <ul class="clean">
+    <li>กิจกรรมจิตอาสา ตามพันธกิจที่ส่งเสริมให้ผู้เรียน "เป็นพลเมืองและพลโลกที่ดี"</li>
+    <li>การฝึกงานในสถานประกอบการ</li>
+    <li>การแข่งขันทักษะวิชาชีพ และงานประกวดผลงาน</li>
+    <li>พิธีมอบประกาศนียบัตรผู้สำเร็จการศึกษา</li>
+   </ul>
+   <p class="cap" style="margin-top:12px">สาขาสามารถเพิ่มชื่อกิจกรรม วันที่ และภาพจริงของปีนี้ในส่วนนี้ได้</p>
+  </div>
+ </div></div>
+ <div class="band tint"><div class="wrap">
+  <h2>ตัวอย่างผลงานนักเรียน <span class="tag">ผลงานจำลอง</span></h2>
+  <p class="cap">ทั้ง 3 ชิ้นด้านล่างเป็นผลงานตัวอย่างที่จำลองขึ้น เพื่อแสดงว่าสาขานี้ทำอะไรได้ ไม่ใช่ผลงานของนักเรียนจริง</p>
+  <div class="grid3">
+   <div class="work"><div class="thumb" role="img" aria-label="ภาพจำลอง: หน้าเว็บร้านขนมออนไลน์ มีเมนูขนมและปุ่มสั่งซื้อ"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="200" fill="#ffe7ef"/><rect x="20" y="18" width="280" height="22" rx="6" fill="#e04f7f"/><circle cx="80" cy="110" r="38" fill="#f6b3c8"/><circle cx="80" cy="100" r="22" fill="#fff"/><circle cx="170" cy="110" r="38" fill="#8fd0f7"/><circle cx="260" cy="110" r="38" fill="#c48a3f"/><rect x="110" y="166" width="100" height="22" rx="11" fill="#e04f7f"/></svg></div><div class="body"><h3>เว็บไซต์ร้านขนม</h3><p class="cap">ทำหน้าร้านออนไลน์ พร้อมเมนูและราคา</p></div></div>
+   <div class="work"><div class="thumb" role="img" aria-label="ภาพจำลอง: โพสต์โฆษณาโซเชียลมีเดีย ลดราคา 20 เปอร์เซ็นต์"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="200" fill="#1565c0"/><circle cx="250" cy="70" r="60" fill="#8fd0f7"/><text x="250" y="82" text-anchor="middle" font-family="Prompt" font-weight="700" font-size="34" fill="#0b2a52">-20%</text><rect x="24" y="44" width="130" height="16" rx="8" fill="#fff"/><rect x="24" y="70" width="90" height="12" rx="6" fill="#2aa7f0"/><rect x="24" y="140" width="110" height="30" rx="15" fill="#fff"/></svg></div><div class="body"><h3>โพสต์โปรโมชัน</h3><p class="cap">ออกแบบกราฟิกสำหรับขายของบนโซเชียล</p></div></div>
+   <div class="work"><div class="thumb" role="img" aria-label="ภาพจำลอง: ตาราง Excel สรุปยอดขายพร้อมกราฟแท่ง"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="200" fill="#eef7ee"/><g fill="#1f8a4c"><rect x="40" y="120" width="34" height="56"/><rect x="92" y="90" width="34" height="86"/><rect x="144" y="104" width="34" height="72"/><rect x="196" y="60" width="34" height="116"/><rect x="248" y="40" width="34" height="136"/></g><rect x="30" y="176" width="260" height="3" fill="#0b2a52"/><rect x="30" y="16" width="160" height="14" rx="4" fill="#1f8a4c" opacity=".5"/></svg></div><div class="body"><h3>รายงานยอดขาย</h3><p class="cap">ใช้ Excel สรุปข้อมูลและทำกราฟ</p></div></div>
+  </div>
+ </div></div>
+</section>
+
+<!-- ===== CAREER ===== -->
+<section id="p-career" data-page="career" hidden>
+ <div class="pagehead band"><div class="wrap">
+  <div class="crumb"><a href="#home">← กลับหน้าแรก</a></div>
+  <h1>แนวทางอาชีพและการศึกษาต่อ</h1>
+  <p>จบแล้วเลือกได้หลายทาง ทั้งทำงาน เรียนต่อ หรือเป็นเจ้าของธุรกิจ</p>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <h2>อาชีพที่ทำได้</h2>
+  <div class="grid3">
+   <div class="card"><h3>พนักงานสำนักงาน / ธุรการ</h3><p>จัดทำเอกสาร ดูแลข้อมูล ใช้โปรแกรมสำนักงานคล่อง</p></div>
+   <div class="card"><h3>แอดมินเพจ / ร้านออนไลน์</h3><p>ตอบลูกค้า ลงสินค้า ดูแลออเดอร์บนแพลตฟอร์มต่างๆ</p></div>
+   <div class="card"><h3>กราฟิกดีไซเนอร์</h3><p>ออกแบบโพสต์ โปสเตอร์ และสื่อโฆษณา</p></div>
+   <div class="card"><h3>คอนเทนต์ครีเอเตอร์</h3><p>ถ่ายภาพ ตัดต่อวิดีโอสั้น เขียนแคปชันขายของ</p></div>
+   <div class="card"><h3>ผู้ช่วยดูแลระบบคอมพิวเตอร์</h3><p>ติดตั้ง ซ่อมบำรุง ดูแลเครือข่ายในบริษัท</p></div>
+   <div class="card"><h3>เจ้าของธุรกิจออนไลน์</h3><p>เปิดร้านขายของออนไลน์ของตัวเอง</p></div>
+  </div>
+ </div></div>
+ <div class="band tint"><div class="wrap grid2">
+  <div>
+   <h2>เส้นทางเรียนต่อ</h2>
+   <div class="time">
+    <div><b>ม.3</b><span>เข้าเรียน ปวช. สาขาเทคโนโลยีธุรกิจดิจิทัล (3 ปี)</span></div>
+    <div><b>ปวช.</b><span>ต่อ ปวส. ที่ บี.ที.แอด ได้เลย (2 ปี) ซึ่งรับผู้จบ ปวช. ทุกสาขา</span></div>
+    <div><b>ปวส.</b><span>ต่อปริญญาตรี (หลักสูตรต่อเนื่อง) ในสาขาที่เกี่ยวข้อง เช่น ธุรกิจดิจิทัล คอมพิวเตอร์ธุรกิจ เทคโนโลยีสารสนเทศ</span></div>
+   </div>
+  </div>
+  <div class="card">
+   <h3>ทักษะที่ติดตัวไป</h3>
+   <ul class="clean">
+    <li>ใช้คอมพิวเตอร์และโปรแกรมธุรกิจได้คล่อง</li>
+    <li>ออกแบบสื่อและทำการตลาดออนไลน์</li>
+    <li>คิดเป็น แก้ปัญหาเป็น ทำงานเป็นทีม</li>
+    <li>บุคลิกภาพดี สื่อสารกับลูกค้าได้ ตามเอกลักษณ์ "บุคลิกภาพงาม มีความเป็นนักบริหาร"</li>
+   </ul>
+  </div>
+ </div></div>
+</section>
+
+<!-- ===== APPLY ===== -->
+<section id="p-apply" data-page="apply" hidden>
+ <div class="pagehead band"><div class="wrap">
+  <div class="crumb"><a href="#home">← กลับหน้าแรก</a></div>
+  <h1>การสมัครและติดต่อ</h1>
+  <p>สมัครออนไลน์ได้ที่เว็บไซต์วิทยาลัย หรือมาสมัครด้วยตนเอง</p>
+ </div></div>
+ <div class="band"><div class="wrap grid2">
+  <div>
+   <h2>สมัครเรียน ปีการศึกษา 2569</h2>
+   <ul class="clean">
+    <li><b>ภาคปกติ</b> เรียนวันจันทร์–ศุกร์</li>
+    <li><b>ภาคบ่าย</b> เรียนวันอาทิตย์วันเดียว</li>
+    <li><b>ปวช.</b> รับผู้จบ ม.3 หรือ กศน. ม.3</li>
+    <li><b>ปวส.</b> รับผู้จบ ม.6, ปวช. ทุกสาขา หรือ กศน. ม.6</li>
+   </ul>
+   <h3 style="margin-top:18px">ข้อมูลที่ต้องเตรียมกรอกในใบสมัครออนไลน์</h3>
+   <p>ชื่อ-สกุล เลขบัตรประชาชน วันเกิด ที่อยู่ เบอร์โทร ข้อมูลบิดา มารดา หรือผู้ปกครอง และโรงเรียนเดิม</p>
+   <div class="btns"><a class="btn" href="http://www.btad.ac.th/goto/register69.php">ไปหน้าสมัครออนไลน์ของวิทยาลัย</a></div>
+   <p class="cap" style="margin-top:10px">ค่าเล่าเรียนและวันเปิดรับสมัคร โปรดสอบถามวิทยาลัยโดยตรง</p>
+  </div>
+  <div class="card tint contact">
+   <h2>ติดต่อวิทยาลัย</h2>
+   <p><b>วิทยาลัยอาชีวศึกษาเทคนิคบริหารธุรกิจกรุงเทพ</b><br>88 ซอยสุขุมวิท 73 แขวงพระโขนงเหนือ เขตวัฒนา กรุงเทพฯ 10260</p>
+   <p class="big">0-2311-2339</p>
+   <p>หรือ <span style="white-space:nowrap">0-2311-6810</span>, <span style="white-space:nowrap">0-2332-0252</span></p>
+   <p>เว็บไซต์: <a href="http://www.btad.ac.th">www.btad.ac.th</a><br>
+   Facebook สาขา: <a href="https://www.facebook.com/114065478688936">BTAd-สาขาเทคโนโลยีธุรกิจดิจิทัล</a><br>
+   แผนที่: <a href="https://www.google.com/maps/search/?api=1&query=วิทยาลัยอาชีวศึกษาเทคนิคบริหารธุรกิจกรุงเทพ">เปิดใน Google Maps</a></p>
+  </div>
+ </div></div>
+</section>
+
+<!-- ===== MORE ===== -->
+<section id="p-more" data-page="more" hidden>
+ <div class="pagehead band"><div class="wrap">
+  <div class="crumb"><a href="#home">← กลับหน้าแรก</a></div>
+  <h1>อื่นๆ น่ารู้</h1>
+  <p>แบบทดสอบความถนัด ประวัติวิทยาลัย และคำถามที่พบบ่อย</p>
+ </div></div>
+ <div class="band"><div class="wrap grid2">
+  <div class="card quiz" id="quiz">
+   <h2>สาขานี้เหมาะกับเราไหม?</h2>
+   <p class="cap">ตอบ 5 ข้อ ใช่ หรือ ไม่ใช่ (แบบทดสอบเพื่อความสนุก)</p>
+   <div id="qs"></div>
+   <div class="meter" aria-hidden="true"><i id="bar"></i></div>
+   <p id="res" aria-live="polite"><b>ตอบให้ครบเพื่อดูผล</b></p>
+   <button id="reset" type="button">เริ่มใหม่</button>
+  </div>
+  <div>
+   <h2>ประวัติวิทยาลัยโดยย่อ</h2>
+   <div class="time">
+    <div><b>2522</b><span>ก่อตั้งเมื่อ 24 พ.ค. ในชื่อ "กรุงเทพธุรกิจพณิชยการ" โดยอาจารย์อุดม และอาจารย์พิศมัย แสงหิรัญ นักเรียนรุ่นแรก 175 คน</span></div>
+    <div><b>2524</b><span>มีนักเรียนทั้งหมด 1,249 คน</span></div>
+    <div><b>2526</b><span>เปลี่ยนชื่อเป็น "เทคนิคบริหารธุรกิจกรุงเทพ"</span></div>
+    <div><b>2533</b><span>มีเพลงประจำสถาบัน "มาร์ชเทคนิค" และ "บีทีแอดรำลึก"</span></div>
+    <div><b>2543</b><span>มอบประกาศนียบัตรผู้จบ ปวส. ครั้งที่ 1</span></div>
+   </div>
+   <p style="margin-top:14px">สีประจำวิทยาลัย <b>ฟ้า–ขาว</b> · องค์สักการะ <b>ท้าวมหาพรหม</b> · เนื้อที่ 6 ไร่ 90 ตารางวา</p>
+  </div>
+ </div></div>
+ <div class="band tint"><div class="wrap" style="max-width:860px">
+  <div>
+   <h2>คำถามที่พบบ่อย</h2>
+   <details><summary>ไม่เก่งคอมพิวเตอร์ เรียนได้ไหม?</summary><p>ได้ หลักสูตรเริ่มจากพื้นฐาน ขอแค่ชอบลองทำและฝึกสม่ำเสมอ</p></details>
+   <details><summary>ทำงานไปด้วย เรียนไปด้วยได้ไหม?</summary><p>วิทยาลัยมีภาคบ่ายที่เรียนวันอาทิตย์วันเดียว สอบถามรายละเอียดสาขาที่เปิดได้ที่วิทยาลัย</p></details>
+   <details><summary>ต่างจากสาขาคอมพิวเตอร์ธุรกิจอย่างไร?</summary><p>เป็นสาขาเดียวกันที่ปรับชื่อและเนื้อหาให้ทันยุคดิจิทัล เน้นการทำธุรกิจและการตลาดออนไลน์มากขึ้น</p></details>
+   <details><summary>จบ ปวช. แล้วต่อ ปวส. ที่นี่ได้ไหม?</summary><p>ได้ วิทยาลัยเปิดสอน ปวส. สาขาเทคโนโลยีธุรกิจดิจิทัลด้วย</p></details>
+  </div>
+ </div></div>
+</section>
+</main>
+
+<footer class="band"><div class="wrap grid3">
+ <div><img src="logo.png" alt="ตราวิทยาลัย BTAd" width="56" height="56" style="display:block;margin-bottom:8px"><b style="font-family:Prompt;font-size:18px">BTAd · เทคโนโลยีธุรกิจดิจิทัล</b><p>วิทยาลัยอาชีวศึกษาเทคนิคบริหารธุรกิจกรุงเทพ<br>88 ซอยสุขุมวิท 73 เขตวัฒนา กรุงเทพฯ 10260</p></div>
+ <div><b>โทร</b><p>0-2311-2339 · 0-2311-6810 · 0-2332-0252</p></div>
+ <div><b>เมนู</b><p><a href="#home">หน้าแรก</a> · <a href="#about">แนะนำสาขา</a> · <a href="#works">ผลงาน</a> · <a href="#career">อาชีพ</a> · <a href="#apply">สมัคร</a> · <a href="#more">อื่นๆ</a></p></div>
+</div></footer>
+
+<script>
+{
+const pages=['home','about','works','career','apply','more'];
+const nav=document.getElementById('nav');const mb=document.getElementById('menuBtn');
+function show(){
+ let h=location.hash.slice(1);if(!pages.includes(h))h='home';
+ pages.forEach(p=>{document.getElementById('p-'+p).hidden=p!==h});
+ nav.querySelectorAll('a').forEach(a=>{if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ nav.classList.remove('open');mb.setAttribute('aria-expanded','false');
+ window.scrollTo(0,0);
+}
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+window.addEventListener('hashchange',show);show();
+document.addEventListener('click',e=>{const t=e.target.closest('.btn,nav a,#menuBtn,.quiz button,a.card,.logo,.showcase');if(!t)return;t.classList.remove('boing');void t.offsetWidth;t.classList.add('boing')});
+document.addEventListener('animationend',e=>{if(e.animationName==='boing')e.target.classList.remove('boing')});
+
+const qs=['ชอบใช้คอมพิวเตอร์หรือมือถือทำสิ่งใหม่ๆ','สนใจขายของออนไลน์ หรืออยากมีร้านของตัวเอง','ชอบออกแบบภาพ ตัดต่อคลิป หรือแต่งรูป','อยากทำงานในสำนักงานที่ใช้เทคโนโลยี','ชอบแก้ปัญหาและเรียนรู้ด้วยการลงมือทำ'];
+const ans={};const box=document.getElementById('qs');
+box.innerHTML=qs.map((q,i)=>`<div class="q"><p style="margin-bottom:6px">${i+1}. ${q}</p><div class="opts"><button type="button" data-i="${i}" data-v="1" aria-pressed="false">ใช่</button><button type="button" data-i="${i}" data-v="0" aria-pressed="false">ไม่ใช่</button></div></div>`).join('');
+function upd(){
+ const n=Object.keys(ans).length,y=Object.values(ans).reduce((a,b)=>a+b,0);
+ box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',ans[b.dataset.i]==b.dataset.v?'true':'false'));
+ document.getElementById('bar').style.width=(n?y/qs.length*100:0)+'%';
+ const r=document.getElementById('res');
+ if(n<qs.length){r.innerHTML='<b>ตอบแล้ว '+n+' จาก '+qs.length+' ข้อ</b>';return}
+ r.innerHTML=y>=4?'<b>เหมาะมาก!</b> ใช่ '+y+' ข้อ สาขานี้ตรงกับความชอบของคุณ <a href="#apply">ดูวิธีสมัคร</a>':y>=2?'<b>น่าลอง</b> ใช่ '+y+' ข้อ ลองอ่าน <a href="#about">รายละเอียดสาขา</a> เพิ่มเติม':'<b>ลองดูสาขาอื่นด้วย</b> ใช่ '+y+' ข้อ บี.ที.แอดยังมีบัญชี การตลาด การโรงแรม ฯลฯ';
+}
+box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ans[b.dataset.i]=+b.dataset.v;upd()});
+document.getElementById('reset').addEventListener('click',()=>{for(const k in ans)delete ans[k];upd()});
+}
+{
+const feed=document.getElementById('feed');const clips=[...feed.querySelectorAll('.clip')];const vids=clips.map(c=>c.querySelector('video'));
+const mute=document.getElementById('mute'),bp=document.getElementById('bigplay'),no=document.getElementById('clipNo'),pr=document.getElementById('prog');
+let cur=0,muted=true;
+function play(i){vids.forEach((v,k)=>{if(k!==i){v.pause();v.currentTime=0}});const v=vids[i];v.muted=muted;const pp=v.play();if(pp)pp.catch(()=>bp.classList.add('on'));bp.classList.remove('on');no.textContent='คลิป '+(i+1)+'/'+vids.length}
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6){cur=clips.indexOf(e.target);if(!document.getElementById('p-home').hidden)play(cur)}})},{root:feed,threshold:[.6]});
+clips.forEach(c=>io.observe(c));
+vids.forEach(v=>{v.addEventListener('click',()=>{if(v.paused){v.play().catch(()=>{});bp.classList.remove('on')}else{v.pause();bp.classList.add('on')}});v.addEventListener('timeupdate',()=>{if(v===vids[cur]&&v.duration)pr.style.width=(v.currentTime/v.duration*100)+'%'})});
+mute.addEventListener('click',()=>{muted=!muted;vids[cur].muted=muted;mute.textContent=muted?'🔇':'🔊';mute.setAttribute('aria-label',muted?'เปิดเสียง':'ปิดเสียง')});
+function go(d){const i=Math.max(0,Math.min(clips.length-1,cur+d));clips[i].scrollIntoView({behavior:'smooth',block:'nearest'})}
+feed.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();go(1)}if(e.key==='ArrowUp'){e.preventDefault();go(-1)}});
+window.addEventListener('hashchange',()=>{if(document.getElementById('p-home').hidden)vids.forEach(v=>v.pause());else play(cur)});
+}
+</script>
+
+</html>
